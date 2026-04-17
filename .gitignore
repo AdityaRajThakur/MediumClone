@@ -1,0 +1,7 @@
+backend/node_modules
+common/node_modules
+
+backend/wrangler.toml
+backend/wrangler.jsonc
+backend/.gitignore
+
